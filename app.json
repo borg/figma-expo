@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "Matching App",
+    "slug": "matching-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icons/General Purpose Icons.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "scheme": "matching-app",
+    "splash": {
+      "image": "./assets/Illustrations.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.matchingapp.expo",
+      "infoPlist": {
+        "UIBackgroundModes": [
+          "audio"
+        ]
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icons/General Purpose Icons.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.matchingapp.expo"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-av",
+        {
+          "microphonePermission": "Allow $(PRODUCT_NAME) to access your microphone."
+        }
+      ],
+      "expo-asset"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
